@@ -14,3 +14,14 @@ document.querySelector('#bag').onclick=()=>{renderCart();dialog.showModal()};doc
 document.querySelector('#checkout').onclick=()=>{const c=document.querySelector('#confirmation');c.hidden=false;c.innerHTML=`<h3>${method==='delivery'?'Delivery':'Pickup'} checkout preview</h3><p>Your demo order is ready for review. No order was placed and no payment was collected. A live checkout would confirm availability, ${method==='delivery'?'delivery eligibility, ':''}taxes and the final total before payment.</p><p style="margin-top:14px">For a real order, call <a href="tel:+15702356973">(570) 235-6973</a>.</p>`;c.scrollIntoView({behavior:'smooth',block:'nearest'})};renderMenu();renderCart();
 
 document.querySelector('#menu-search').addEventListener('input',renderMenu);document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',()=>{category=a.dataset.jump;document.querySelector('#menu-search').value='';document.querySelectorAll('[data-category]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.category===category));renderMenu()}));
+
+// Keep the business artwork fixed while the real venue photos change gently.
+const photos=Array.from(document.querySelectorAll('.bar-slide'));
+const photoPause=document.querySelector('#photo-pause');
+const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+let photoIndex=0,photoTimer=null,photosPaused=reducedMotion.matches;
+function updatePhotoTimer(){clearInterval(photoTimer);photoTimer=null;photoPause.textContent=photosPaused?'Play photos':'Pause photos';if(!photosPaused&&!document.hidden)photoTimer=setInterval(()=>{photos[photoIndex].classList.remove('active');photoIndex=(photoIndex+1)%photos.length;photos[photoIndex].classList.add('active');document.querySelector('#photo-label').textContent=photoIndex?'Outdoor seating':'Inside the bar';},8000);}
+photoPause.addEventListener('click',()=>{photosPaused=!photosPaused;updatePhotoTimer()});
+document.addEventListener('visibilitychange',updatePhotoTimer);
+reducedMotion.addEventListener('change',e=>{if(e.matches){photosPaused=true;updatePhotoTimer()}});
+updatePhotoTimer();
