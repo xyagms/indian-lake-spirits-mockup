@@ -1,0 +1,664 @@
+{
+  "source": "https://indianlakespirits.com/menu",
+  "retrieved": "2026-12-04",
+  "items": [
+    [
+      "Chicken Wings",
+      "Chicken Wings",
+      "",
+      8.0,
+      true
+    ],
+    [
+      "Boneless Chicken Bites",
+      "Boneless Chicken Bites",
+      "Breaded or not breaded",
+      8.99,
+      true
+    ],
+    [
+      "Burger",
+      "Burgers & Sandwiches",
+      "",
+      9.99,
+      true
+    ],
+    [
+      "Cheeseburger",
+      "Burgers & Sandwiches",
+      "",
+      10.99,
+      true
+    ],
+    [
+      "Cheeseburger Your Way",
+      "Burgers & Sandwiches",
+      "Up to 3 toppings",
+      11.99,
+      true
+    ],
+    [
+      "Black and Blue Burger",
+      "Burgers & Sandwiches",
+      "Cajun seasoned, American, bacon & blue cheese",
+      12.99,
+      true
+    ],
+    [
+      "Morning Star Burger",
+      "Burgers & Sandwiches",
+      "American, bacon & fried egg",
+      12.99,
+      true
+    ],
+    [
+      "Mushroom & Swiss Burger",
+      "Burgers & Sandwiches",
+      "Yep you guessed it",
+      12.99,
+      true
+    ],
+    [
+      "The Rancher Burger",
+      "Burgers & Sandwiches",
+      "Bacon, BBQ, cheese sauce & onion rings",
+      12.99,
+      true
+    ],
+    [
+      "Tex Mex Burger",
+      "Burgers & Sandwiches",
+      "Taco seasoned, salsa & queso cheese",
+      12.99,
+      true
+    ],
+    [
+      "Fried or Grilled Chicken Sandwich",
+      "Burgers & Sandwiches",
+      "Comes with American cheese, lettuce, tomato, onion & mayo",
+      10.99,
+      true
+    ],
+    [
+      "Fish Sandwich",
+      "Burgers & Sandwiches",
+      "Comes with tartar sauce and lettuce",
+      10.99,
+      true
+    ],
+    [
+      "Regular with Onions",
+      "Old Forge",
+      "",
+      5.99,
+      true
+    ],
+    [
+      "Any Specialty Old Forge",
+      "Old Forge",
+      "",
+      6.99,
+      true
+    ],
+    [
+      "Italian Stromboli",
+      "Stromboli",
+      "",
+      13.99,
+      true
+    ],
+    [
+      "Ribeye Cheesesteak Finicky Stromboli",
+      "Stromboli",
+      "",
+      13.99,
+      true
+    ],
+    [
+      "Ribeye Cheesesteak Supreme Stromboli",
+      "Stromboli",
+      "",
+      13.99,
+      true
+    ],
+    [
+      "Chicken Cheeseteak Finicky Stromboli",
+      "Stromboli",
+      "",
+      13.99,
+      true
+    ],
+    [
+      "Chicken Cheesesteak Supreme Stromboli",
+      "Stromboli",
+      "",
+      13.99,
+      true
+    ],
+    [
+      "Buffalo Chicken Stromboli",
+      "Stromboli",
+      "",
+      13.99,
+      true
+    ],
+    [
+      "Sausage, Peppers & Onions Stromboli",
+      "Stromboli",
+      "",
+      13.99,
+      true
+    ],
+    [
+      "Chicken Cordon Bleu Stromboli",
+      "Stromboli",
+      "",
+      13.99,
+      true
+    ],
+    [
+      "Meat Wagon Boli",
+      "Stromboli",
+      "",
+      14.99,
+      true
+    ],
+    [
+      "Fish and Fries",
+      "From the Sea",
+      "",
+      11.99,
+      false
+    ],
+    [
+      "Shrimp and Fries",
+      "From the Sea",
+      "",
+      11.99,
+      false
+    ],
+    [
+      "Grilled Cheese and Fries",
+      "Little Indians",
+      "",
+      5.99,
+      false
+    ],
+    [
+      "Hot Dog and Fries",
+      "Little Indians",
+      "",
+      5.99,
+      false
+    ],
+    [
+      "Chicken Tenders (2) & Fries",
+      "Little Indians",
+      "",
+      6.99,
+      false
+    ],
+    [
+      "Jalape\u00f1o Poppers (6)",
+      "Starters",
+      "Served with pizza sauce",
+      6.99,
+      false
+    ],
+    [
+      "Mini Pierogies",
+      "Starters",
+      "Served with sour cream",
+      6.99,
+      false
+    ],
+    [
+      "Mini Tacos (12)",
+      "Starters",
+      "Served with sour cream or taco sauce",
+      6.99,
+      false
+    ],
+    [
+      "Mozzarella Sticks (6)",
+      "Starters",
+      "Served with pizza sauce",
+      6.99,
+      false
+    ],
+    [
+      "Onion Rings",
+      "Starters",
+      "Served with fiesta sauce",
+      6.99,
+      false
+    ],
+    [
+      "Garlic Cheesey Sticks",
+      "Starters",
+      "Served with pizza sauce",
+      7.99,
+      false
+    ],
+    [
+      "Chicken Tenders (3) and Fries",
+      "Starters",
+      "",
+      11.99,
+      false
+    ],
+    [
+      "French Fries or Tater Tots",
+      "Starters",
+      "",
+      4.0,
+      true
+    ],
+    [
+      "Soup or Chili",
+      "Soups",
+      "",
+      3.5,
+      true
+    ],
+    [
+      "French Onion Soup",
+      "Soups",
+      "Crock",
+      6.0,
+      false
+    ],
+    [
+      "Tossed Salad",
+      "Salads",
+      "",
+      6.99,
+      false
+    ],
+    [
+      "Antipasto Salad",
+      "Salads",
+      "",
+      11.99,
+      false
+    ],
+    [
+      "Chef Salad",
+      "Salads",
+      "",
+      11.99,
+      false
+    ],
+    [
+      "Buffalo Chicken Salad",
+      "Salads",
+      "",
+      11.99,
+      false
+    ],
+    [
+      "Nacho Taco Salad",
+      "Salads",
+      "",
+      11.99,
+      false
+    ],
+    [
+      "Turkey Club Salad",
+      "Salads",
+      "",
+      11.99,
+      false
+    ],
+    [
+      "Caesar Salad",
+      "Salads",
+      "",
+      9.99,
+      false
+    ],
+    [
+      "Ham & Cheese Sub",
+      "Cold Subs",
+      "",
+      7.99,
+      true
+    ],
+    [
+      "Turkey & Cheese Sub",
+      "Cold Subs",
+      "",
+      7.99,
+      true
+    ],
+    [
+      "Egg Salad Sub",
+      "Cold Subs",
+      "",
+      7.99,
+      true
+    ],
+    [
+      "Tuna Salad Sub",
+      "Cold Subs",
+      "",
+      7.99,
+      true
+    ],
+    [
+      "Turkey Club Sub",
+      "Cold Subs",
+      "",
+      7.99,
+      true
+    ],
+    [
+      "Italian Sub",
+      "Cold Subs",
+      "",
+      7.99,
+      true
+    ],
+    [
+      "Ribeye Cheesesteak Finicky Sub",
+      "Hot Subs",
+      "Just deli chopped steak & pizza cheese",
+      7.99,
+      true
+    ],
+    [
+      "Ribeye Cheesesteak Garden Sub",
+      "Hot Subs",
+      "Deli chopped steak, mayo, lettuce, tomato & onion",
+      7.99,
+      true
+    ],
+    [
+      "Ribeye Cheesesteak Supreme Sub",
+      "Hot Subs",
+      "Deli chopped steak, pizza cheese, mushrooms, saute onions & peppers. Topped with marinara sauce",
+      7.99,
+      true
+    ],
+    [
+      "Philly Cheesesteak Sub",
+      "Hot Subs",
+      "Deli chopped steak, saute onions topped with cheese sauce",
+      7.99,
+      true
+    ],
+    [
+      "Chicken Cheesesteak Finicky Sub",
+      "Hot Subs",
+      "Just deli chopped chicken & pizza cheese",
+      7.99,
+      true
+    ],
+    [
+      "Chicken Cheesesteak Garden Sub",
+      "Hot Subs",
+      "Deli chopped chicken, mayo, lettuce, tomato & onion",
+      7.99,
+      true
+    ],
+    [
+      "Chicken Cheesesteak Supreme Sub",
+      "Hot Subs",
+      "Deli chopped chicken, pizza cheese, mushrooms, saute onions & peppers. Topped with marinara sauce",
+      7.99,
+      true
+    ],
+    [
+      "Italian Sausage, Peppers & Onions Sub",
+      "Hot Subs",
+      "Provolone, sausage, peppers and onions",
+      7.99,
+      true
+    ],
+    [
+      "New Buffalo Chicken Sub",
+      "Hot Subs",
+      "Deli chopped chicken, wing sauce and blue cheese",
+      7.99,
+      true
+    ],
+    [
+      "Old Buffalo Chicken Sub",
+      "Hot Subs",
+      "Chicken tenders, wing sauce and blue cheese",
+      7.99,
+      true
+    ],
+    [
+      "Chicken Cordon Bleu Sub",
+      "Hot Subs",
+      "Ham, ranch, chicken tenders, pizza cheese",
+      7.99,
+      true
+    ],
+    [
+      "Parmigiana (Chicken or Meatball) Sub",
+      "Hot Subs",
+      "Provolone, meat, marinara topped with pizza cheese",
+      7.99,
+      true
+    ],
+    [
+      "Veggie Sub",
+      "Hot Subs",
+      "Broccoli, black olives, onion, sweet peppers, mushrooms, pizza cheese",
+      7.99,
+      true
+    ],
+    [
+      "Ham & Cheese Wrap",
+      "Cold Wraps",
+      "",
+      9.99,
+      false
+    ],
+    [
+      "Turkey & Cheese Wrap",
+      "Cold Wraps",
+      "",
+      9.99,
+      false
+    ],
+    [
+      "Egg Salad Wrap",
+      "Cold Wraps",
+      "",
+      9.99,
+      false
+    ],
+    [
+      "Tuna Salad Wrap",
+      "Cold Wraps",
+      "",
+      9.99,
+      false
+    ],
+    [
+      "Turkey Club Wrap",
+      "Cold Wraps",
+      "",
+      9.99,
+      false
+    ],
+    [
+      "Italian Wrap",
+      "Cold Wraps",
+      "",
+      9.99,
+      false
+    ],
+    [
+      "Ribeye Cheesesteak Finicky Wrap",
+      "Hot Wraps",
+      "Just deli chopped steak & pizza cheese",
+      9.99,
+      false
+    ],
+    [
+      "Ribeye Cheesesteak Garden Wrap",
+      "Hot Wraps",
+      "Deli chopped steak, mayo, lettuce, tomato & onion",
+      9.99,
+      false
+    ],
+    [
+      "Ribeye Cheesesteak Supreme Wrap",
+      "Hot Wraps",
+      "Deli chopped steak, pizza cheese, mushrooms, saute onions & peppers. Topped with marinara sauce",
+      9.99,
+      false
+    ],
+    [
+      "Philly Cheesesteak Wrap",
+      "Hot Wraps",
+      "Deli chopped steak, saute onions topped with cheese sauce",
+      9.99,
+      false
+    ],
+    [
+      "Chicken Cheesesteak Finicky Wrap",
+      "Hot Wraps",
+      "Just deli chopped chicken & pizza cheese",
+      9.99,
+      false
+    ],
+    [
+      "Chicken Cheesesteak Garden Wrap",
+      "Hot Wraps",
+      "Deli chopped chicken, mayo, lettuce, tomato & onion",
+      9.99,
+      false
+    ],
+    [
+      "Chicken Cheesesteak Supreme Wrap",
+      "Hot Wraps",
+      "Deli chopped chicken, pizza cheese, mushrooms, saute onions & peppers. Topped with marinara sauce",
+      9.99,
+      false
+    ],
+    [
+      "Italian Sausage, Peppers & Onions Wrap",
+      "Hot Wraps",
+      "Provolone, sausage, peppers and onions",
+      9.99,
+      false
+    ],
+    [
+      "New Buffalo Chicken Wrap",
+      "Hot Wraps",
+      "Deli chopped chicken, wing sauce and blue cheese",
+      9.99,
+      false
+    ],
+    [
+      "Old Buffalo Chicken Wrap",
+      "Hot Wraps",
+      "Chicken tenders, wing sauce and blue cheese",
+      9.99,
+      false
+    ],
+    [
+      "Chicken Cordon Bleu. Wrap",
+      "Hot Wraps",
+      "Ham, ranch, chicken tenders, pizza cheese",
+      9.99,
+      false
+    ],
+    [
+      "Parmigiana (Chicken or Meatball) Wrap",
+      "Hot Wraps",
+      "Provolone, meat, marinara topped with pizza cheese",
+      9.99,
+      false
+    ],
+    [
+      "Veggie Wrap",
+      "Hot Wraps",
+      "Broccoli, black olives, onion, sweet peppers, mushrooms, pizza cheese",
+      9.99,
+      false
+    ],
+    [
+      "Pizza",
+      "Pizza",
+      "",
+      7.99,
+      true
+    ],
+    [
+      "White Roma Tomato Pizza",
+      "Specialty Pizzas",
+      "American cheese, pizza cheese, Roma tomatoes & oregano",
+      9.99,
+      true
+    ],
+    [
+      "White Broccoli & Cheese Pizza",
+      "Specialty Pizzas",
+      "American cheese, pizza cheese, broccoli & oregano",
+      9.99,
+      true
+    ],
+    [
+      "White Ricotta, Broccoli & Minced Garlic Pizza",
+      "Specialty Pizzas",
+      "American cheese, pizza cheese, broccoli, ricotta & minced garlic",
+      9.99,
+      true
+    ],
+    [
+      "White Breakfast Pizza",
+      "Specialty Pizzas",
+      "American cheese, pizza cheese, scrambled eggs",
+      9.99,
+      true
+    ],
+    [
+      "White Buffalo Chicken Pizza",
+      "Specialty Pizzas",
+      "American cheese, chopped chicken, swirl of wing sauce, pizza cheese, swirl of wing sauce. Served with bleu cheese",
+      9.99,
+      true
+    ],
+    [
+      "Taco Supreme Pizza",
+      "Specialty Pizzas",
+      "American cheese, taco seasoning, taco meat, taco sauce, pizza cheese topped with shredded lettuce and tomato. Served with sour cream",
+      9.99,
+      true
+    ],
+    [
+      "Veggie Lover Pizza",
+      "Specialty Pizzas",
+      "American cheese, pizza cheese, broccoli, black olives, onion, sweet peppers, mushrooms",
+      9.99,
+      true
+    ],
+    [
+      "BLT Pizza",
+      "Specialty Pizzas",
+      "American cheese slices, pizza cheese, bacon, lettuce, tomato & mayo",
+      9.99,
+      true
+    ],
+    [
+      "Chicken Bacon Ranch Pizza",
+      "Specialty Pizzas",
+      "American cheese, pizza cheese, chopped chicken tenders, bacon & swirl of ranch",
+      9.99,
+      true
+    ],
+    [
+      "Meat Wagon Pizza",
+      "Specialty Pizzas",
+      "Steak, bacon, sausage, pepperoni, ham on double dough",
+      9.99,
+      true
+    ]
+  ]
+}
